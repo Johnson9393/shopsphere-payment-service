@@ -18,3 +18,7 @@ shopsphere:
     registry: ${GLUE_REGISTRY:dev-shopsphere}
     region: ${AWS_REGION:us-east-1}
     topic: shopsphere.payments
+
+logging:
+  pattern:
+    level: "trace_id=%mdc{trace_id} span_id=%mdc{span_id} %5p"
